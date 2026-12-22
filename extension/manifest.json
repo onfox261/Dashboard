@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "PC Dashboard - WhatsApp Web",
+  "version": "1.0.0",
+  "description": "Mostra no painel local os nomes de conversas com mensagens não lidas.",
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {"service_worker":"worker.js"},
+  "content_scripts": [{"matches":["https://web.whatsapp.com/*"],"js":["chats.js"]}]
+}

@@ -1,0 +1,37 @@
+QWidget {font-family:"Segoe UI";font-size:15px;color:#f6f6f7;background:transparent;}
+QWidget#vision {background:#000003;}
+QFrame#card {background:qlineargradient(x1:0,y1:0,x2:0.4,y2:1,stop:0 rgba(255,255,255,23),stop:0.50 rgba(20,12,29,72),stop:1 rgba(0,0,5,87));border:1px solid rgba(255,255,255,54);border-radius:25px;}
+
+QLabel#brand {font-size:22px;font-weight:700;}
+QLabel#clock {font-size:26px;font-weight:600;}
+QLabel#section {font-size:18px;font-weight:600;}
+QLabel#muted {color:#aaafb6;font-size:14px;}
+QLabel#metric {font-size:24px;font-weight:600;}
+QPushButton {background:rgba(255,255,255,28);border:0;border-radius:12px;}
+QPushButton:hover {background:rgba(255,255,255,55);}
+QPushButton:pressed {background:#555b61;}
+QPushButton#muteButton {border-radius:16px;background:rgba(255,255,255,35);}
+QPushButton#muteButton[muted="true"] {background:#542932;}
+QPushButton#muteButton:hover {background:#484b4f;}
+QFrame#dock {background:rgba(9,5,20,122);border:1px solid rgba(255,255,255,36);border-radius:32px;}
+QPushButton#skip {background:transparent;border-radius:22px;}
+QPushButton#skip:hover {background:#414549;}
+QPushButton#playback {background:#9564e8;border-radius:27px;}
+QPushButton#playback:hover {background:#b48aff;}
+QPushButton:disabled {background:rgba(255,255,255,23);}
+QProgressBar#track {border:0;min-height:12px;max-height:12px;background:rgba(255,255,255,30);border-radius:6px;}
+QProgressBar#track::chunk {background:#cbb0ff;border-radius:6px;}
+QSlider::groove:vertical {background:rgba(255,255,255,33);width:12px;border-radius:6px;}
+QSlider::handle:vertical {height:13px;margin:0 -3px;background:white;border-radius:6px;}
+QScrollArea {border:none;}
+QScrollBar:vertical {width:6px;}
+QScrollBar:horizontal {height:8px;}
+QScrollBar::handle {background:#595c60;border-radius:3px;min-width:22px;min-height:22px;}
+QScrollBar::add-line,QScrollBar::sub-line {height:0;width:0;}
+QToolTip {background:#282b2f;color:white;padding:6px;border:1px solid #555;}
+QFrame#timeCard {border-radius:25px;background:qlineargradient(x1:0,y1:0,x2:0.4,y2:1,stop:0 rgba(255,255,255,26),stop:1 rgba(0,0,5,80));border:1px solid rgba(255,255,255,60);}
+QLabel#weekday {font-size:14px;letter-spacing:2px;color:#cfb1ff;font-weight:600;}
+QLabel#clock {font-size:48px;font-weight:600;color:#faf3ff;}
+QLabel#calendar {font-size:16px;color:#d4c4e8;}
+QLabel#smallValue {font-size:19px;font-weight:600;}
+QFrame#toolbar {background:rgba(15,10,24,85);border:1px solid rgba(255,255,255,45);border-radius:21px;}
